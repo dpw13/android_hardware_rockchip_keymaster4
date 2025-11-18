@@ -145,7 +145,9 @@ cc_binary {
         "system/keymaster/ng/include",
     ],
     shared_libs: [
+        // Needed by prebuilt libRkkeymint
         "android.hardware.security.keymint-V2-ndk",
+        "android.hardware.security.rkp-V2-ndk",
         "android.hardware.security.sharedsecret-V1-ndk",
         "android.hardware.security.secureclock-V1-ndk",
         "libbase",
